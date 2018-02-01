@@ -1,4 +1,4 @@
-Master nodes should be reachable directly without using stun/turn servers and should forward UDP port 1053 (as of today) and any other port that is required by the service. 
+Master nodes should be reachable directly without using stun/turn servers and should forward UDP port 1053 (as of today) and any other port that is required by the service to the beendu-node machine. 
 
 This is how I did it on my ASUS RTN66U router:
 
